@@ -42,12 +42,12 @@ Property Vista develops VIDA, an AI-powered multifamily leasing platform connect
 **Organizational Impact:**
 
 - Advanced AI-native engineering adoption by mentoring engineers in integrating AI agents into everyday development.
-- Built an operator-invoked Codex skill that traces CloudWatch alarms through Lambda logs, Logs Insights, DynamoDB, and repository code, producing RCA reports with supporting queries and recommended fixes for defects, misconfigurations, and suspected attacks.
-- Built an operator-invoked Codex skill that locates Vivian users by email, phone, name, or web-chat ID and reconstructs system-event timelines and complete conversations from read-only DynamoDB and CloudWatch queries.
+- Built an operator-invoked AI skill that traces CloudWatch alarms through Lambda logs, Logs Insights, DynamoDB, and repository code, producing RCA reports with supporting queries and recommended fixes for defects, misconfigurations, and suspected attacks.
+- Built an operator-invoked AI skill that locates Vivian users by email, phone, name, or web-chat ID and reconstructs system-event timelines and complete conversations from read-only DynamoDB and CloudWatch queries.
 
 **Robot Bakery**
 
-Developed Robot Bakery using Codex to orchestrate a standard software development lifecycle; continue to maintain and extend it. The Codex-orchestrated agentic SDLC platform is used by all engineers to process Jira tickets through discovery, design, planning, implementation, testing, review, and closure.
+Developed Robot Bakery using AI to orchestrate a standard software development lifecycle; continue to maintain and extend it. The AI-orchestrated agentic SDLC platform is used by all engineers to process Jira tickets through discovery, design, planning, implementation, testing, review, and closure.
 
 - Paired task-tuned agents with read-only critics; the orchestrator enforces scripted workflow gates and iterates until both agents agree on completion.
 - Enforced test-driven implementation with unit, integration, and browser tests.
