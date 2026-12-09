@@ -4,11 +4,11 @@
     "fileId": "1UJJjGHyt_VwZ6xB4fJHmDn1T5qSgoNIP",
     "modifiedTime": "2026-10-09T14:49:17.898Z"
   },
-  "reviewedAt": "2026-10-12",
+  "reviewedAt": "2026-12-09",
   "files": [
     {
       "path": "index.html",
-      "sha256": "ad6f5d59076dc82c0049c24918acd0df9eeebecaf524f880416d363f7b08b9b7"
+      "sha256": "f0b232aa2a2872733b3db3a0815f7fb95bbf481e52e46b85cb60ee327f8a62a5"
     },
     {
       "path": "css/main.css",
@@ -16,7 +16,7 @@
     },
     {
       "path": "resume/Brian_Raines_Resume.pdf",
-      "sha256": "8ce877c96da1d540c23b0948b6b24de4500e0176c34d5a0d43314f1c77c8e579"
+      "sha256": "70587e20d929c4a404d51d581074b0e621135b548195605a0a48fe5492b99d9d"
     },
     {
       "path": "vcard/Brian_Raines.vcf",
